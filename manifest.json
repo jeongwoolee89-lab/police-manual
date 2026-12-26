@@ -1,0 +1,17 @@
+{
+  "name": "폴리스 핸드북 - 경찰 실무 매뉴얼",
+  "short_name": "폴리스 핸드북",
+  "description": "신임·후배 경찰관을 위한 오프라인 실무 매뉴얼 및 현장 체크리스트",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0f2544",
+  "theme_color": "#0f2544",
+  "icons": [
+    {
+      "src": "icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

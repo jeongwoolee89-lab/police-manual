@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <rect width="128" height="128" rx="28" fill="#0f2544"/>
+  <path d="M64 18 L104 34 V62 C104 86 86 104 64 112 C42 104 24 86 24 62 V34 Z" fill="#1e40af" stroke="#93c5fd" stroke-width="4"/>
+  <text x="64" y="72" text-anchor="middle" font-family="Arial, sans-serif" font-size="26" font-weight="800" fill="#ffffff">POL</text>
+</svg>
